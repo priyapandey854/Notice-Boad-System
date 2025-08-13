@@ -1,0 +1,399 @@
+/* Public Notice Board - Simple Table Design */
+
+/* Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+    padding: 20px;
+}
+
+/* Container and Layout */
+.main-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    background: white;
+    padding: 20px;
+    border: 1px solid #ddd;
+}
+
+/* Header Section */
+.header {
+    background: #2c3e50;
+    color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border: 1px solid #34495e;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo h1 {
+    font-size: 24px;
+    font-weight: bold;
+    margin: 0;
+    color: white;
+}
+
+.logo h1 b {
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    padding: 8px 15px;
+    border: 1px solid white;
+    background: transparent;
+}
+
+.nav-links a:hover {
+    background: white;
+    color: #2c3e50;
+}
+
+/* Notice Board Section */
+.notice-board {
+    background: white;
+    padding: 20px;
+    border: 1px solid #ddd;
+}
+
+.board-title {
+    font-size: 20px;
+    font-weight: bold;
+    color: #2c3e50;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #3498db;
+}
+
+/* Search Container */
+.search-container {
+    margin-bottom: 20px;
+    padding: 15px;
+    background: #f8f9fa;
+    border: 1px solid #ddd;
+}
+
+.search-form {
+    max-width: 100%;
+}
+
+.search-input-group {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.search-input {
+    flex: 1;
+    min-width: 300px;
+    padding: 10px;
+    border: 1px solid #ddd;
+    font-size: 14px;
+    outline: none;
+}
+
+.search-input:focus {
+    border-color: #3498db;
+}
+
+.search-btn {
+    background: #3498db;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+.search-btn:hover {
+    background: #2980b9;
+}
+
+.clear-search-btn {
+    background: #e74c3c;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    text-decoration: none;
+}
+
+.clear-search-btn:hover {
+    background: #c0392b;
+    text-decoration: none;
+    color: white;
+}
+
+.search-results {
+    background: #d4edda;
+    padding: 10px 15px;
+    margin-bottom: 15px;
+    border: 1px solid #c3e6cb;
+    color: #155724;
+}
+
+.search-results p {
+    margin: 0;
+}
+
+/* Notice Table */
+.notice-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.notice-table th {
+    background: #34495e;
+    color: white;
+    padding: 12px;
+    text-align: left;
+    border: 1px solid #2c3e50;
+    font-weight: bold;
+}
+
+.notice-table td {
+    padding: 12px;
+    border: 1px solid #ddd;
+    vertical-align: top;
+}
+
+.notice-table tr:nth-child(even) {
+    background: #f9f9f9;
+}
+
+.notice-table tr:hover {
+    background: #f1f1f1;
+}
+
+.category-badge {
+    background: #3498db;
+    color: white;
+    padding: 4px 8px;
+    font-size: 12px;
+    display: inline-block;
+    border: 1px solid #2980b9;
+}
+
+.view-btn {
+    background: #27ae60;
+    color: white;
+    padding: 6px 12px;
+    text-decoration: none;
+    border: 1px solid #229954;
+    display: inline-block;
+    cursor: pointer;
+}
+
+.view-btn:hover {
+    background: #229954;
+    color: white;
+    text-decoration: none;
+}
+
+/* Notice Details Page */
+.notice-details {
+    background: white;
+    padding: 20px;
+    border: 1px solid #ddd;
+    margin-top: 20px;
+}
+
+.detail-title {
+    font-size: 20px;
+    font-weight: bold;
+    color: #2c3e50;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #3498db;
+}
+
+.detail-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.detail-table th {
+    background: #34495e;
+    color: white;
+    padding: 12px;
+    font-weight: bold;
+    text-align: left;
+    border: 1px solid #2c3e50;
+    width: 200px;
+}
+
+.detail-table td {
+    padding: 12px;
+    background: #f8f9fa;
+    border: 1px solid #ddd;
+}
+
+.detail-table tr {
+    border-bottom: 1px solid #ddd;
+}
+
+/* Back Button */
+.back-btn {
+    background: #95a5a6;
+    color: white;
+    padding: 8px 15px;
+    border: 1px solid #7f8c8d;
+    text-decoration: none;
+    display: inline-block;
+    margin-bottom: 15px;
+}
+
+.back-btn:hover {
+    background: #7f8c8d;
+    color: white;
+    text-decoration: none;
+}
+
+/* Empty State */
+.empty-state {
+    text-align: center;
+    padding: 40px 20px;
+    background: #f8f9fa;
+    border: 1px solid #ddd;
+    margin-top: 20px;
+}
+
+.empty-state .icon {
+    font-size: 48px;
+    margin-bottom: 15px;
+    color: #95a5a6;
+}
+
+.empty-state h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+    color: #2c3e50;
+}
+
+.empty-state p {
+    font-size: 14px;
+    color: #7f8c8d;
+    margin-bottom: 15px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .main-container {
+        padding: 15px;
+    }
+    
+    .header-content {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+    
+    .logo h1 {
+        font-size: 20px;
+    }
+    
+    .nav-links {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+    
+    .notice-board {
+        padding: 15px;
+    }
+    
+    .board-title {
+        font-size: 18px;
+    }
+    
+    .notice-details {
+        padding: 15px;
+    }
+    
+    .detail-title {
+        font-size: 18px;
+    }
+    
+    .search-input-group {
+        flex-direction: column;
+    }
+    
+    .search-input {
+        min-width: auto;
+        width: 100%;
+        margin-bottom: 10px;
+    }
+    
+    .search-btn, .clear-search-btn {
+        width: 100%;
+    }
+    
+    .notice-table th,
+    .notice-table td {
+        padding: 8px;
+        font-size: 12px;
+    }
+    
+    .detail-table th,
+    .detail-table td {
+        padding: 8px;
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 480px) {
+    .logo h1 {
+        font-size: 18px;
+    }
+    
+    .nav-links {
+        flex-direction: column;
+        gap: 8px;
+    }
+    
+    .search-container {
+        padding: 10px;
+    }
+    
+    .search-input {
+        padding: 8px;
+        font-size: 14px;
+    }
+    
+    .search-btn, .clear-search-btn {
+        padding: 8px 15px;
+        font-size: 14px;
+    }
+    
+    .notice-table {
+        font-size: 11px;
+    }
+    
+    .notice-table th,
+    .notice-table td {
+        padding: 6px;
+    }
+}
+
+/* Remove all modern effects - keep it simple */
